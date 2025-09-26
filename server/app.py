@@ -19,7 +19,7 @@ nltk.download('punkt', quiet=True)
 nltk.download('wordnet', quiet=True)
 
 app = Flask(__name__)
-CORS(app)  # Enable CORS for React frontend
+CORS(app)
 
 # Initialize models and data
 print("Loading models and data...")
