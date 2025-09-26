@@ -1,0 +1,14 @@
+# Core backend
+flask
+flask-cors
+
+# Data processing
+pandas
+numpy
+
+# NLP & Search
+nltk
+rank-bm25
+faiss-cpu
+sentence-transformers
+transformers
